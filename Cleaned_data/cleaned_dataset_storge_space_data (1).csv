@@ -1,0 +1,351 @@
+Space_ID,Provider_ID,City,Storage_Category,Space_Size_SqFt,Monthly_Price,Availability_Status,Listed_Date
+SPC-3000,PRV-2119,Bangalore,Vehicle Storage,200.0,306.24,Booked,2024-12-10
+SPC-3001,PRV-2086,,Locker,200.0,477.78,Available,2025-07-15
+SPC-3002,PRV-2162,Noida,Climate Controlled,1000.0,1346.97,Booked,2025-04-29
+SPC-3003,PRV-2198,Chennai,Climate Controlled,100.0,218.47,Booked,2025-05-05
+SPC-3004,PRV-2180,Noida,Vehicle Storage,500.0,1092.41,Available,2025-02-10
+SPC-3005,PRV-2053,Pune,Warehouse,25.0,56.32,Booked,2025-02-20
+SPC-3006,PRV-2083,Gurgaon,Climate Controlled,1000.0,2352.6,Maintenance,2024-10-05
+SPC-3007,PRV-2024,Hyderabad,Warehouse,100.0,154.19,Available,2025-06-11
+SPC-3008,PRV-2066,Pune,Vehicle Storage,25.0,37.3,Available,2025-08-25
+SPC-3009,PRV-2189,Noida,Warehouse,100.0,180.52,Booked,2025-08-24
+SPC-3010,PRV-2182,Ahemdabad,Warehouse,1000.0,1544.62,Booked,2024-09-21
+SPC-3011,PRV-2173,Noida,Warehouse,25.0,53.87,Available,2025-07-05
+SPC-3012,PRV-2151,Noida,Climate Controlled,1000.0,2026.72,Available,2025-02-10
+SPC-3013,PRV-2045,Mumbai,Self Storage,100.0,233.75,Available,2024-12-06
+SPC-3014,PRV-2021,Chennai,Locker,200.0,261.51,Booked,2025-07-04
+SPC-3015,PRV-2138,Ahemdabad,Warehouse,50.0,119.48,Available,2025-08-05
+SPC-3016,PRV-2175,Noida,Warehouse,200.0,316.27,Available,2024-10-25
+SPC-3017,PRV-2007,Bangalore,Warehouse,1000.0,1837.9,Booked,2025-07-30
+SPC-3018,PRV-2038,Chennai,Self Storage,1000.0,1770.19,Available,2025-01-05
+SPC-3019,PRV-2162,Pune,Vehicle Storage,1000.0,2188.41,Available,2025-03-12
+SPC-3020,PRV-2048,Ahemdabad,Climate Controlled,25.0,43.66,Available,2025-05-01
+SPC-3021,PRV-2045,Pune,Self Storage,500.0,1213.31,Booked,2025-08-15
+SPC-3022,PRV-2037,Gurgaon,Warehouse,1000.0,2373.29,Available,2024-11-27
+SPC-3023,PRV-2135,Noida,Self Storage,200.0,466.76,Booked,2025-08-02
+SPC-3024,PRV-2053,Pune,Self Storage,50.0,64.63,Available,2025-04-03
+SPC-3025,PRV-2164,Pune,Self Storage,1000.0,2310.54,Available,2024-12-01
+SPC-3026,PRV-2091,Mumbai,Vehicle Storage,1000.0,2216.13,Available,2025-06-30
+SPC-3027,PRV-2039,Pune,Locker,1000.0,1334.57,Available,2025-04-23
+SPC-3028,PRV-2033,Bangalore,Climate Controlled,25.0,33.49,Booked,2025-03-03
+SPC-3029,PRV-2095,Bangalore,Vehicle Storage,1000.0,1331.51,Available,2024-10-08
+SPC-3030,PRV-2078,Chennai,Vehicle Storage,200.0,242.95,Booked,2025-01-17
+SPC-3031,PRV-2126,Noida,Locker,100.0,191.32,Available,2025-03-14
+SPC-3032,PRV-2016,Hyderabad,Vehicle Storage,500.0,1232.71,Maintenance,2024-09-15
+SPC-3033,PRV-2160,Gurgaon,Self Storage,1000.0,1770.29,Booked,2025-05-15
+SPC-3034,PRV-2174,Pune,Self Storage,25.0,47.57,Booked,2025-01-13
+SPC-3035,PRV-2109,Pune,Warehouse,200.0,,Available,2024-09-01
+SPC-3036,PRV-2051,Ahemdabad,Vehicle Storage,1000.0,1531.74,Available,2024-10-19
+SPC-3037,PRV-2117,Mumbai,Warehouse,25.0,,Available,2024-12-05
+SPC-3038,PRV-2008,Hyderabad,Climate Controlled,100.0,191.03,Booked,2025-03-20
+SPC-3039,PRV-2032,Chennai,Self Storage,50.0,97.02,Available,2024-09-26
+SPC-3040,PRV-2187,Gurgaon,Climate Controlled,1000.0,1646.13,Booked,2025-08-09
+SPC-3041,PRV-2112,Hyderabad,Locker,200.0,386.01,Booked,2025-04-23
+SPC-3042,PRV-2148,Pune,Self Storage,25.0,32.38,Available,2025-08-15
+SPC-3043,PRV-2185,Ahemdabad,Climate Controlled,25.0,54.85,Booked,2025-05-02
+SPC-3044,PRV-2084,Noida,Locker,1000.0,1570.09,Booked,2025-08-24
+SPC-3045,PRV-2196,Mumbai,Climate Controlled,25.0,58.85,Booked,2025-07-24
+SPC-3046,PRV-2009,Noida,Locker,50.0,83.91,Available,2025-08-17
+SPC-3047,PRV-2005,Chennai,Locker,25.0,34.64,Available,2024-10-21
+SPC-3048,PRV-2114,Hyderabad,Self Storage,500.0,1052.32,Available,2024-11-20
+SPC-3049,PRV-2120,Chennai,,500.0,706.98,Booked,2024-10-06
+SPC-3050,PRV-2140,Pune,Locker,25.0,54.49,Booked,2024-11-06
+SPC-3051,PRV-2064,Chennai,Locker,1000.0,2458.55,Available,2025-01-07
+SPC-3052,PRV-2019,Noida,Self Storage,500.0,1106.71,Booked,2025-02-02
+SPC-3053,PRV-2056,Ahemdabad,Warehouse,200.0,245.84,Available,2025-05-03
+SPC-3054,PRV-2045,Chennai,Vehicle Storage,500.0,,Booked,2024-12-20
+SPC-3055,PRV-2135,Bangalore,Vehicle Storage,25.0,52.6,Maintenance,
+SPC-3056,PRV-2009,Ahemdabad,Warehouse,1000.0,2273.1,Booked,2025-01-20
+SPC-3057,PRV-2112,Hyderabad,Climate Controlled,100.0,127.28,Booked,2025-08-22
+SPC-3058,PRV-2194,Mumbai,Self Storage,1000.0,1824.14,Available,2025-03-16
+SPC-3059,PRV-2138,Mumbai,Warehouse,1000.0,1895.98,Available,2024-12-18
+SPC-3060,PRV-2011,Pune,Vehicle Storage,1000.0,1419.86,Booked,2024-11-18
+SPC-3061,PRV-2137,Pune,Locker,200.0,323.84,Available,2025-02-08
+SPC-3062,PRV-2152,Bangalore,Vehicle Storage,50.0,88.61,Available,2024-09-19
+SPC-3063,PRV-2176,Hyderabad,Locker,25.0,57.08,Booked,
+SPC-3064,PRV-2176,,Self Storage,50.0,120.41,Available,2025-03-24
+SPC-3065,PRV-2010,Mumbai,Locker,100.0,201.69,Booked,2024-09-29
+SPC-3066,PRV-2189,Mumbai,Warehouse,50.0,85.67,Booked,2025-03-26
+SPC-3067,PRV-2117,Mumbai,Locker,25.0,38.26,Booked,2025-06-07
+SPC-3068,PRV-2163,Noida,Climate Controlled,25.0,61.92,Booked,2025-01-29
+SPC-3069,PRV-2038,Mumbai,Warehouse,100.0,247.79,Booked,2025-04-28
+SPC-3070,PRV-2052,Chennai,Self Storage,25.0,60.06,,2025-05-24
+SPC-3071,PRV-2055,Hyderabad,Warehouse,100.0,,Booked,2025-03-01
+SPC-3072,PRV-2103,Ahemdabad,Climate Controlled,100.0,162.35,Available,2024-12-14
+SPC-3073,PRV-2128,Ahemdabad,Self Storage,25.0,56.55,Booked,2025-04-24
+SPC-3074,PRV-2055,Bangalore,Vehicle Storage,500.0,865.72,Booked,2025-02-20
+SPC-3075,PRV-2117,Chennai,Climate Controlled,100.0,162.48,Available,2025-02-05
+SPC-3076,PRV-2131,Mumbai,Self Storage,25.0,54.21,Available,2025-02-19
+SPC-3077,PRV-2029,Mumbai,Locker,500.0,651.78,Booked,2025-07-08
+SPC-3078,PRV-2011,Pune,Warehouse,100.0,126.31,Available,2025-02-04
+SPC-3079,PRV-2034,Pune,Self Storage,500.0,891.17,Booked,2025-05-16
+SPC-3080,PRV-2076,Bangalore,Warehouse,200.0,355.87,Maintenance,2025-02-11
+SPC-3081,PRV-2179,Mumbai,Locker,1000.0,2364.34,Available,2025-01-25
+SPC-3082,PRV-2158,Bangalore,Self Storage,200.0,272.8,Booked,2025-02-01
+SPC-3083,PRV-2101,Chennai,Vehicle Storage,500.0,680.13,Available,2024-10-08
+SPC-3084,PRV-2086,Ahemdabad,Climate Controlled,100.0,139.17,Booked,2025-01-09
+SPC-3085,PRV-2195,Mumbai,Self Storage,25.0,30.97,Available,2025-08-24
+SPC-3086,PRV-2051,Hyderabad,Locker,50.0,64.66,,2025-05-13
+SPC-3087,PRV-2079,Noida,Self Storage,25.0,51.45,Available,2025-03-27
+SPC-3088,PRV-2134,Chennai,Warehouse,50.0,88.05,Available,2024-12-04
+SPC-3089,PRV-2021,Mumbai,Self Storage,50.0,109.63,Available,2025-08-14
+SPC-3090,PRV-2074,Noida,Vehicle Storage,100.0,249.04,Available,2025-07-24
+SPC-3091,PRV-2183,Hyderabad,Self Storage,500.0,1028.37,Available,2025-02-18
+SPC-3092,PRV-2057,Pune,Climate Controlled,25.0,31.64,Available,2025-05-08
+SPC-3093,PRV-2092,Bangalore,Self Storage,500.0,667.97,Available,2025-03-09
+SPC-3094,PRV-2191,Pune,Warehouse,200.0,469.06,Booked,2025-03-18
+SPC-3095,PRV-2102,Ahemdabad,Self Storage,100.0,188.57,Booked,2025-04-09
+SPC-3096,PRV-2139,Pune,Vehicle Storage,100.0,227.23,Booked,2024-09-24
+SPC-3097,PRV-2006,Mumbai,Locker,200.0,462.72,Booked,2025-05-02
+SPC-3098,PRV-2127,Hyderabad,Self Storage,25.0,60.15,Available,2025-07-21
+SPC-3099,PRV-2054,Pune,Self Storage,1000.0,2434.78,Available,2025-01-06
+SPC-3100,PRV-2105,Mumbai,Climate Controlled,200.0,384.25,Available,2024-12-02
+SPC-3101,PRV-2061,Ahemdabad,,25.0,41.08,Booked,2025-06-27
+SPC-3102,PRV-2089,Noida,Locker,50.0,122.52,Maintenance,2025-01-11
+SPC-3103,PRV-2097,Hyderabad,Warehouse,100.0,191.16,Available,2024-10-25
+SPC-3104,PRV-2076,Pune,Self Storage,25.0,32.09,Available,2025-02-05
+SPC-3105,PRV-2182,Bangalore,Locker,500.0,1017.8,Available,2024-09-29
+SPC-3106,PRV-2118,Bangalore,Warehouse,500.0,982.0,Booked,2025-03-30
+SPC-3107,PRV-2035,Hyderabad,Vehicle Storage,100.0,236.45,Booked,2025-02-01
+SPC-3108,PRV-2088,Bangalore,Vehicle Storage,200.0,409.83,Available,2025-06-20
+SPC-3109,PRV-2151,Pune,Locker,1000.0,1653.77,Available,2025-04-10
+SPC-3110,PRV-2171,Pune,Warehouse,200.0,491.22,Booked,2024-12-24
+SPC-3111,PRV-2144,Hyderabad,Vehicle Storage,25.0,56.05,Booked,2025-02-05
+SPC-3112,PRV-2129,Pune,Locker,200.0,403.91,Available,2025-05-17
+SPC-3113,PRV-2140,Noida,Vehicle Storage,100.0,158.08,Booked,2025-05-09
+SPC-3114,PRV-2158,Mumbai,Vehicle Storage,25.0,,Available,2024-12-31
+SPC-3115,PRV-2092,Ahemdabad,Vehicle Storage,50.0,103.55,Booked,2025-06-26
+SPC-3116,PRV-2113,Noida,Climate Controlled,200.0,258.72,,2025-05-21
+SPC-3117,PRV-2027,,Warehouse,200.0,306.74,Available,2024-10-19
+SPC-3118,PRV-2187,Bangalore,Locker,1000.0,2128.07,Available,2025-07-26
+SPC-3119,PRV-2154,Mumbai,Locker,25.0,45.6,Booked,2025-06-24
+SPC-3120,PRV-2142,Hyderabad,Warehouse,500.0,861.56,Available,2024-11-16
+SPC-3121,PRV-2032,Gurgaon,Warehouse,200.0,279.38,Booked,2025-01-05
+SPC-3122,PRV-2019,Bangalore,Warehouse,100.0,177.44,Booked,2025-03-16
+SPC-3123,PRV-2169,Mumbai,Warehouse,200.0,440.38,Booked,2025-04-09
+SPC-3124,PRV-2139,Pune,Self Storage,1000.0,1543.22,Available,2024-11-30
+SPC-3125,PRV-2100,Hyderabad,Locker,50.0,60.35,Available,2024-09-08
+SPC-3126,PRV-2022,Gurgaon,Self Storage,1000.0,2069.06,Booked,2024-10-02
+SPC-3127,PRV-2199,Hyderabad,Vehicle Storage,200.0,492.88,Available,2025-07-17
+SPC-3128,PRV-2111,Gurgaon,Vehicle Storage,500.0,994.44,Booked,2025-05-27
+SPC-3129,PRV-2013,Gurgaon,Locker,200.0,271.18,Booked,2025-03-10
+SPC-3130,PRV-2090,Bangalore,Vehicle Storage,25.0,40.42,Available,2025-08-15
+SPC-3131,PRV-2152,Pune,Warehouse,200.0,465.59,Booked,2025-02-10
+SPC-3132,PRV-2076,Bangalore,Self Storage,500.0,751.17,Available,2024-10-31
+SPC-3133,PRV-2084,Gurgaon,Warehouse,25.0,49.75,Available,2025-05-22
+SPC-3134,PRV-2108,Gurgaon,Vehicle Storage,100.0,172.35,Maintenance,2025-06-12
+SPC-3135,PRV-2030,Chennai,Self Storage,25.0,36.75,Maintenance,2024-12-04
+SPC-3136,PRV-2121,Mumbai,Warehouse,1000.0,2257.43,Available,2024-10-11
+SPC-3137,PRV-2106,Chennai,Locker,50.0,108.28,,2025-01-27
+SPC-3138,PRV-2053,Mumbai,Warehouse,1000.0,2060.07,Available,2025-03-23
+SPC-3139,PRV-2132,Ahemdabad,Vehicle Storage,25.0,37.68,Available,2025-05-25
+SPC-3140,PRV-2140,Noida,Self Storage,100.0,132.72,Available,2024-09-02
+SPC-3141,PRV-2155,Hyderabad,Locker,200.0,389.8,Booked,
+SPC-3142,PRV-2042,Bangalore,Self Storage,25.0,47.99,Available,2025-03-13
+SPC-3143,PRV-2088,Ahemdabad,Locker,1000.0,1444.9,Available,2025-08-02
+SPC-3144,PRV-2114,Ahemdabad,Self Storage,25.0,31.83,Available,2025-03-15
+SPC-3145,PRV-2098,Hyderabad,Vehicle Storage,,32.62,Booked,2025-08-09
+SPC-3146,PRV-2046,Hyderabad,Locker,25.0,62.27,Available,2025-05-07
+SPC-3147,PRV-2070,Mumbai,Climate Controlled,100.0,221.87,Available,2025-03-31
+SPC-3148,PRV-2165,Chennai,Self Storage,500.0,1199.29,Available,2025-01-31
+SPC-3149,PRV-2066,Pune,Self Storage,500.0,726.79,,2025-02-05
+SPC-3150,PRV-2061,Mumbai,Warehouse,,61.22,Booked,2025-01-17
+SPC-3151,PRV-2108,Pune,Locker,100.0,138.55,Available,2025-04-09
+SPC-3152,PRV-2166,Ahemdabad,Climate Controlled,100.0,186.18,Booked,2025-05-31
+SPC-3153,PRV-2036,Pune,,25.0,56.97,Available,2025-02-01
+SPC-3154,PRV-2118,Chennai,Warehouse,1000.0,1654.74,Booked,2025-05-07
+SPC-3155,PRV-2085,Mumbai,Climate Controlled,1000.0,1752.28,Available,2025-06-06
+SPC-3156,PRV-2125,Gurgaon,Locker,50.0,68.33,Available,2025-07-01
+SPC-3157,PRV-2135,Hyderabad,Climate Controlled,25.0,33.99,Available,2025-06-03
+SPC-3158,PRV-2051,Gurgaon,Self Storage,50.0,100.27,Booked,2024-09-02
+SPC-3159,PRV-2090,Chennai,Self Storage,1000.0,2078.19,Booked,2024-11-27
+SPC-3160,PRV-2032,Noida,Warehouse,1000.0,2210.53,Available,2025-06-14
+SPC-3161,PRV-2080,Chennai,Locker,25.0,48.09,Booked,2025-01-08
+SPC-3162,PRV-2041,Noida,Locker,50.0,101.97,Available,2024-11-17
+SPC-3163,PRV-2111,Mumbai,Climate Controlled,50.0,60.88,Available,2025-05-18
+SPC-3164,PRV-2125,Hyderabad,Warehouse,25.0,35.27,Available,2025-04-29
+SPC-3165,PRV-2154,,Locker,50.0,124.02,Booked,2025-01-19
+SPC-3166,PRV-2135,Gurgaon,Self Storage,200.0,259.76,Booked,2025-04-16
+SPC-3167,PRV-2150,Noida,Climate Controlled,1000.0,2082.42,Available,2025-02-10
+SPC-3168,PRV-2105,Hyderabad,,500.0,714.45,Available,2025-04-24
+SPC-3169,PRV-2124,Bangalore,Self Storage,100.0,213.17,Available,2025-01-06
+SPC-3170,PRV-2112,Bangalore,Warehouse,50.0,105.89,Available,2025-03-19
+SPC-3171,PRV-2063,Bangalore,Locker,50.0,75.22,Available,2024-10-01
+SPC-3172,PRV-2122,Pune,Self Storage,100.0,155.05,Available,2025-01-16
+SPC-3173,PRV-2113,Chennai,Vehicle Storage,50.0,102.56,Available,2024-09-21
+SPC-3174,PRV-2019,Mumbai,Vehicle Storage,100.0,170.71,Available,2025-04-22
+SPC-3175,PRV-2015,Gurgaon,Warehouse,25.0,36.32,Available,2025-03-21
+SPC-3176,PRV-2144,Mumbai,Self Storage,200.0,430.24,Available,2025-06-06
+SPC-3177,PRV-2018,Pune,Climate Controlled,200.0,280.08,Available,2025-01-09
+SPC-3178,PRV-2119,Mumbai,Self Storage,1000.0,2312.34,Booked,2025-01-26
+SPC-3179,PRV-2135,Noida,Vehicle Storage,500.0,934.54,Available,2024-09-29
+SPC-3180,PRV-2165,Bangalore,Warehouse,,66.87,Booked,2025-07-05
+SPC-3181,PRV-2037,Gurgaon,Warehouse,500.0,1051.15,Available,2025-02-09
+SPC-3182,PRV-2180,Chennai,Climate Controlled,25.0,,Available,2025-08-23
+SPC-3183,PRV-2092,Mumbai,Warehouse,200.0,317.49,Available,2025-08-06
+SPC-3184,PRV-2104,Mumbai,Warehouse,25.0,43.73,Available,2024-10-31
+SPC-3185,PRV-2099,Ahemdabad,Warehouse,25.0,39.7,Available,2025-01-03
+SPC-3186,PRV-2089,Ahemdabad,Warehouse,50.0,77.1,Booked,2024-11-10
+SPC-3187,PRV-2158,Ahemdabad,Warehouse,25.0,35.32,Available,2025-07-23
+SPC-3188,PRV-2043,Chennai,Vehicle Storage,200.0,334.32,Available,2025-05-01
+SPC-3189,PRV-2187,Bangalore,Self Storage,500.0,763.14,Booked,2025-05-07
+SPC-3190,PRV-2075,Hyderabad,Locker,200.0,417.69,,2025-04-09
+SPC-3191,PRV-2144,Bangalore,Warehouse,50.0,104.45,Booked,2024-09-21
+SPC-3192,PRV-2078,Gurgaon,Locker,200.0,370.48,Available,2024-11-21
+SPC-3193,PRV-2072,Bangalore,Locker,100.0,221.13,Maintenance,2025-08-10
+SPC-3194,PRV-2166,,Vehicle Storage,500.0,1146.87,Available,2024-09-10
+SPC-3195,PRV-2169,Noida,Warehouse,100.0,195.37,Available,2024-09-12
+SPC-3196,PRV-2175,Noida,Locker,100.0,200.46,Booked,2025-05-21
+SPC-3197,PRV-2139,Chennai,Warehouse,1000.0,1567.75,Available,
+SPC-3198,PRV-2095,Ahemdabad,Climate Controlled,50.0,118.17,Available,2025-03-11
+SPC-3199,PRV-2088,Mumbai,Climate Controlled,25.0,30.79,Booked,
+SPC-3200,PRV-2102,Pune,Climate Controlled,100.0,165.32,Available,2024-12-23
+SPC-3201,PRV-2145,Pune,Locker,200.0,427.67,Available,2024-09-26
+SPC-3202,PRV-2005,Hyderabad,Climate Controlled,25.0,32.6,Booked,2025-05-29
+SPC-3203,PRV-2121,Mumbai,Vehicle Storage,200.0,287.62,Available,2024-10-03
+SPC-3204,PRV-2170,Hyderabad,Vehicle Storage,200.0,393.21,Booked,2024-11-01
+SPC-3205,PRV-2115,Ahemdabad,Locker,25.0,48.2,Maintenance,2025-04-17
+SPC-3206,PRV-2162,Hyderabad,Warehouse,25.0,54.02,Available,2025-06-30
+SPC-3207,PRV-2181,Mumbai,Self Storage,200.0,451.28,,2024-12-04
+SPC-3208,PRV-2061,Gurgaon,Warehouse,50.0,68.36,Available,2024-10-05
+SPC-3209,PRV-2196,Mumbai,Warehouse,500.0,611.95,Available,2025-03-12
+SPC-3210,PRV-2143,Pune,Warehouse,,2096.53,Booked,2024-11-15
+SPC-3211,PRV-2135,Noida,Warehouse,500.0,795.9,Available,2025-05-07
+SPC-3212,PRV-2088,Ahemdabad,Self Storage,50.0,100.69,Available,2024-11-22
+SPC-3213,PRV-2095,Gurgaon,Climate Controlled,1000.0,1395.71,Booked,2024-09-25
+SPC-3214,PRV-2125,Chennai,Warehouse,25.0,45.24,Booked,2024-10-27
+SPC-3215,PRV-2089,Gurgaon,Vehicle Storage,1000.0,1855.75,Available,2024-10-02
+SPC-3216,PRV-2085,Gurgaon,Locker,200.0,392.12,Available,2025-07-16
+SPC-3217,PRV-2158,Hyderabad,Locker,500.0,933.56,Booked,2024-09-12
+SPC-3218,PRV-2137,Pune,Vehicle Storage,1000.0,1844.4,Maintenance,2025-07-16
+SPC-3219,PRV-2183,Hyderabad,Warehouse,200.0,326.51,Booked,2025-07-30
+SPC-3220,PRV-2120,Hyderabad,Self Storage,50.0,64.63,Available,2024-12-01
+SPC-3221,PRV-2075,Chennai,Climate Controlled,1000.0,1316.38,Available,2024-09-01
+SPC-3222,PRV-2091,Ahemdabad,Locker,200.0,352.78,Available,2025-07-23
+SPC-3223,PRV-2069,Mumbai,Climate Controlled,50.0,83.13,Available,2025-01-14
+SPC-3224,PRV-2147,Bangalore,Self Storage,25.0,46.77,Booked,2025-03-15
+SPC-3225,PRV-2132,Hyderabad,,50.0,79.81,Booked,2025-01-11
+SPC-3226,PRV-2022,Bangalore,Climate Controlled,50.0,104.71,Maintenance,2024-11-25
+SPC-3227,PRV-2136,Ahemdabad,Self Storage,500.0,1161.57,Available,2025-06-22
+SPC-3228,PRV-2057,Bangalore,Climate Controlled,200.0,317.7,Booked,2025-06-06
+SPC-3229,PRV-2186,,Warehouse,1000.0,1450.88,Booked,2025-07-21
+SPC-3230,PRV-2181,Chennai,Self Storage,500.0,675.52,Booked,2025-02-27
+SPC-3231,PRV-2045,Bangalore,Climate Controlled,100.0,200.11,Available,2024-09-04
+SPC-3232,PRV-2021,Ahemdabad,Warehouse,50.0,88.85,Available,2025-01-04
+SPC-3233,PRV-2191,Ahemdabad,Warehouse,100.0,144.44,Booked,2025-02-22
+SPC-3234,PRV-2007,Noida,Self Storage,500.0,1024.54,Available,2025-05-09
+SPC-3235,PRV-2122,Noida,Vehicle Storage,200.0,278.61,Booked,
+SPC-3236,PRV-2019,Chennai,Locker,500.0,960.3,Available,2024-12-14
+SPC-3237,PRV-2178,Bangalore,Self Storage,200.0,377.06,Booked,2024-11-05
+SPC-3238,PRV-2077,Bangalore,Warehouse,200.0,430.9,Booked,2025-05-21
+SPC-3239,PRV-2038,Noida,Warehouse,25.0,31.79,Booked,2024-10-19
+SPC-3240,PRV-2036,Mumbai,Self Storage,50.0,117.71,Available,2024-09-16
+SPC-3241,PRV-2177,Pune,Vehicle Storage,500.0,1056.94,Booked,2025-01-23
+SPC-3242,PRV-2161,Ahemdabad,Locker,200.0,296.19,Booked,2025-08-06
+SPC-3243,PRV-2074,Mumbai,Climate Controlled,500.0,719.21,Available,2025-05-08
+SPC-3244,PRV-2117,Ahemdabad,Self Storage,500.0,880.58,Booked,2025-08-09
+SPC-3245,PRV-2103,Gurgaon,Locker,,452.57,Available,2025-08-20
+SPC-3246,PRV-2160,Gurgaon,Locker,1000.0,2295.83,Available,2024-11-14
+SPC-3247,PRV-2030,Mumbai,Warehouse,100.0,187.66,Available,2025-06-17
+SPC-3248,PRV-2122,Gurgaon,Climate Controlled,50.0,115.95,Booked,2025-06-09
+SPC-3249,PRV-2053,Noida,Self Storage,50.0,60.35,Available,2024-11-05
+SPC-3250,PRV-2171,Noida,Warehouse,1000.0,1245.73,Booked,2025-01-03
+SPC-3251,PRV-2033,Pune,Warehouse,25.0,59.63,Available,2025-07-16
+SPC-3252,PRV-2198,Mumbai,Vehicle Storage,1000.0,2207.93,Available,2024-11-26
+SPC-3253,PRV-2121,Ahemdabad,Locker,25.0,44.65,Maintenance,2024-10-11
+SPC-3254,PRV-2112,Bangalore,Self Storage,25.0,54.49,Booked,2025-03-05
+SPC-3255,PRV-2061,Ahemdabad,Self Storage,1000.0,2442.33,Booked,2025-08-20
+SPC-3256,PRV-2022,Hyderabad,Self Storage,50.0,110.19,Available,2025-08-01
+SPC-3257,PRV-2045,Noida,Warehouse,100.0,229.51,Available,2025-05-24
+SPC-3258,PRV-2055,Chennai,Vehicle Storage,50.0,109.44,Booked,2025-05-29
+SPC-3259,PRV-2134,Chennai,Climate Controlled,50.0,70.93,Booked,2024-10-12
+SPC-3260,PRV-2117,Noida,Warehouse,50.0,114.18,Available,2024-12-02
+SPC-3261,PRV-2188,Hyderabad,Climate Controlled,1000.0,1453.64,Available,2025-03-04
+SPC-3262,PRV-2130,Chennai,Vehicle Storage,1000.0,2360.39,Booked,2025-04-03
+SPC-3263,PRV-2165,Gurgaon,Locker,1000.0,1796.24,Available,2024-09-17
+SPC-3264,PRV-2161,Noida,Self Storage,50.0,104.0,Booked,2025-05-23
+SPC-3265,PRV-2112,Chennai,Climate Controlled,100.0,184.64,Available,2024-12-23
+SPC-3266,PRV-2043,Noida,Warehouse,25.0,33.05,Available,2025-06-19
+SPC-3267,PRV-2127,Pune,Climate Controlled,500.0,788.97,Maintenance,2025-06-19
+SPC-3268,PRV-2107,Bangalore,Locker,25.0,61.97,Available,2024-10-18
+SPC-3269,PRV-2157,Bangalore,Self Storage,25.0,61.22,Available,2025-07-04
+SPC-3270,PRV-2016,Ahemdabad,Climate Controlled,500.0,808.32,Booked,2024-12-06
+SPC-3271,PRV-2058,Hyderabad,Locker,50.0,124.76,Available,2024-12-04
+SPC-3272,PRV-2137,Noida,Warehouse,100.0,229.92,Available,2025-07-23
+SPC-3273,PRV-2098,Mumbai,Vehicle Storage,100.0,199.42,Booked,2024-11-13
+SPC-3274,PRV-2083,Ahemdabad,Warehouse,25.0,31.3,Available,
+SPC-3275,PRV-2145,Ahemdabad,Self Storage,500.0,1185.94,Available,2024-11-07
+SPC-3276,PRV-2044,Noida,Warehouse,200.0,384.93,Available,2025-05-04
+SPC-3277,PRV-2107,Noida,Warehouse,50.0,116.45,Available,2024-11-16
+SPC-3278,PRV-2186,Ahemdabad,Warehouse,25.0,57.12,Booked,2025-03-27
+SPC-3279,PRV-2061,Ahemdabad,Warehouse,,228.29,Booked,2025-05-12
+SPC-3280,PRV-2058,Bangalore,Self Storage,1000.0,2107.63,Available,2025-04-09
+SPC-3281,PRV-2176,Mumbai,Locker,1000.0,1578.84,Booked,2025-05-20
+SPC-3282,PRV-2190,Gurgaon,Climate Controlled,500.0,818.5,Maintenance,2025-07-28
+SPC-3283,PRV-2159,Ahemdabad,Vehicle Storage,500.0,800.5,Available,2025-08-10
+SPC-3284,PRV-2137,Gurgaon,Climate Controlled,25.0,30.65,Booked,2025-05-17
+SPC-3285,PRV-2010,Bangalore,Climate Controlled,200.0,391.47,Available,2025-07-05
+SPC-3286,PRV-2101,Ahemdabad,Vehicle Storage,100.0,210.85,Booked,2024-11-13
+SPC-3287,PRV-2069,Chennai,Self Storage,25.0,57.75,Booked,2025-01-03
+SPC-3288,PRV-2122,Ahemdabad,Vehicle Storage,200.0,276.44,Available,2025-03-07
+SPC-3289,PRV-2189,Noida,,500.0,953.72,Available,2025-05-12
+SPC-3290,PRV-2174,Hyderabad,Climate Controlled,1000.0,1210.41,Available,2025-07-18
+SPC-3291,PRV-2033,,Self Storage,50.0,66.18,Available,2025-07-05
+SPC-3292,PRV-2100,Ahemdabad,Locker,1000.0,1270.48,Available,2025-04-23
+SPC-3293,PRV-2144,Pune,Vehicle Storage,100.0,214.31,Booked,2025-05-08
+SPC-3294,PRV-2103,Chennai,Locker,100.0,130.54,Available,2025-07-29
+SPC-3295,PRV-2181,Mumbai,Climate Controlled,1000.0,2131.39,Available,2025-08-11
+SPC-3296,PRV-2039,Ahemdabad,Vehicle Storage,1000.0,1524.51,Booked,2024-11-11
+SPC-3297,PRV-2018,Gurgaon,Climate Controlled,200.0,468.21,Available,2025-04-23
+SPC-3298,PRV-2066,Mumbai,Locker,25.0,56.43,Booked,2025-07-21
+SPC-3299,PRV-2081,Chennai,Climate Controlled,500.0,1222.59,Booked,2025-02-03
+SPC-3300,PRV-2180,Ahemdabad,Vehicle Storage,200.0,469.78,Available,2024-12-24
+SPC-3301,PRV-2063,Pune,Vehicle Storage,50.0,120.67,Available,2025-07-10
+SPC-3302,PRV-2082,Bangalore,Climate Controlled,1000.0,2316.37,Available,2025-04-16
+SPC-3303,PRV-2046,Pune,Vehicle Storage,50.0,105.07,Booked,2025-07-19
+SPC-3304,PRV-2005,Noida,Vehicle Storage,50.0,71.07,Available,2025-08-12
+SPC-3305,PRV-2015,Pune,Climate Controlled,200.0,310.64,Booked,2025-05-03
+SPC-3306,PRV-2199,Gurgaon,Locker,500.0,738.27,Booked,2025-07-03
+SPC-3307,PRV-2145,Bangalore,Vehicle Storage,100.0,198.47,Available,2024-09-14
+SPC-3308,PRV-2179,Noida,Vehicle Storage,,46.37,Booked,2024-09-16
+SPC-3309,PRV-2175,Bangalore,Vehicle Storage,100.0,232.72,Available,2024-10-12
+SPC-3310,PRV-2170,Hyderabad,Vehicle Storage,500.0,1219.24,Booked,2024-12-19
+SPC-3311,PRV-2038,Bangalore,Climate Controlled,100.0,172.63,Available,2025-06-05
+SPC-3312,PRV-2176,Ahemdabad,Locker,1000.0,1858.26,Booked,2025-07-21
+SPC-3313,PRV-2112,Mumbai,Locker,1000.0,2462.97,Available,2024-09-19
+SPC-3314,PRV-2139,Hyderabad,Self Storage,200.0,311.82,Booked,2024-11-05
+SPC-3315,PRV-2137,Hyderabad,Vehicle Storage,50.0,111.51,Available,2025-02-14
+SPC-3316,PRV-2070,Mumbai,Vehicle Storage,500.0,746.41,Available,2024-11-12
+SPC-3317,PRV-2109,Gurgaon,Self Storage,500.0,1042.95,Available,2025-07-07
+SPC-3318,PRV-2054,Hyderabad,Locker,100.0,152.97,Available,2024-12-21
+SPC-3319,PRV-2128,Bangalore,,200.0,469.77,Booked,2025-06-01
+SPC-3320,PRV-2048,Pune,Warehouse,100.0,192.99,Booked,2024-11-24
+SPC-3321,PRV-2163,Chennai,Locker,100.0,144.17,Available,2025-01-17
+SPC-3322,PRV-2020,Gurgaon,Vehicle Storage,500.0,745.84,Available,2024-10-09
+SPC-3323,PRV-2036,Bangalore,Warehouse,100.0,184.2,Available,2024-12-14
+SPC-3324,PRV-2115,Noida,Climate Controlled,50.0,122.5,Available,2025-07-21
+SPC-3325,PRV-2023,Noida,Climate Controlled,100.0,220.05,Available,2025-06-08
+SPC-3326,PRV-2054,Pune,Self Storage,50.0,91.74,Available,2025-01-01
+SPC-3327,PRV-2024,Gurgaon,Locker,500.0,819.52,Available,2025-04-06
+SPC-3328,PRV-2134,Gurgaon,Locker,200.0,,Available,2024-10-31
+SPC-3329,PRV-2126,Pune,Warehouse,1000.0,2172.87,Maintenance,2024-12-09
+SPC-3330,PRV-2092,Gurgaon,Vehicle Storage,50.0,110.96,Available,2025-07-04
+SPC-3331,PRV-2093,Hyderabad,Locker,200.0,324.4,Available,2025-08-20
+SPC-3332,PRV-2070,Ahemdabad,Warehouse,200.0,427.5,Booked,2025-03-23
+SPC-3333,PRV-2198,Ahemdabad,Warehouse,50.0,102.76,Booked,2025-05-16
+SPC-3334,PRV-2121,Gurgaon,Locker,500.0,1223.42,Available,2024-09-05
+SPC-3335,PRV-2023,Hyderabad,Warehouse,25.0,60.26,Booked,2025-03-16
+SPC-3336,PRV-2010,Hyderabad,Self Storage,200.0,445.24,Booked,2025-02-27
+SPC-3337,PRV-2072,Mumbai,Self Storage,200.0,428.08,Available,2025-08-08
+SPC-3338,PRV-2011,Mumbai,Locker,500.0,778.13,Available,2025-01-11
+SPC-3339,PRV-2034,Chennai,Vehicle Storage,500.0,1149.88,Available,2025-07-21
+SPC-3340,PRV-2190,Chennai,Self Storage,100.0,175.58,Available,2025-05-11
+SPC-3341,PRV-2195,Chennai,Self Storage,500.0,776.96,Available,2025-05-23
+SPC-3342,PRV-2184,Chennai,Locker,200.0,339.88,Booked,2024-12-02
+SPC-3343,PRV-2140,Pune,Climate Controlled,50.0,114.34,Available,2025-01-28
+SPC-3344,PRV-2022,Pune,Warehouse,25.0,34.83,Available,2025-01-16
+SPC-3345,PRV-2082,Mumbai,Self Storage,100.0,179.3,Available,2025-03-27
+SPC-3346,PRV-2166,Ahemdabad,Climate Controlled,50.0,92.0,Available,2025-01-03
+SPC-3347,PRV-2087,Hyderabad,Vehicle Storage,25.0,31.19,Booked,2025-04-22
+SPC-3348,PRV-2079,Noida,Climate Controlled,25.0,36.36,Available,2024-10-31
+SPC-3349,PRV-2096,Ahemdabad,Locker,25.0,56.87,Booked,2025-07-04
